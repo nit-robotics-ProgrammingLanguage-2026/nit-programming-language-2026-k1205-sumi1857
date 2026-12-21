@@ -7,7 +7,6 @@ int main(void)
 
     int used[100] = {0};
     /* TODO: n 個のキーを読み込み、k % m で衝突回数と使用バケット数を集計して出力 */
-    int used[100] = {0};
     int collisions = 0;
     int count = 0;
 
